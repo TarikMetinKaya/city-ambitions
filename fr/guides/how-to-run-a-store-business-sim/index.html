@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if(location.protocol==="http:"&&/(^|\.)cityambitions\.com$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<title>Gérer une boutique en simulation : prix, stock, équipe</title>
+<meta name="description" content="Les bases de la gestion d&#x27;une boutique dans n&#x27;importe quelle simulation d&#x27;entreprise, avec de vrais exemples tirés de City Ambitions : fixer les prix, tenir le stock et prévoir l&#x27;équipe.">
+
+<link rel="canonical" href="https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="en" href="https://cityambitions.com/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="tr" href="https://cityambitions.com/tr/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="de" href="https://cityambitions.com/de/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="fr" href="https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="es" href="https://cityambitions.com/es/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="pt-BR" href="https://cityambitions.com/pt-br/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="ja" href="https://cityambitions.com/ja/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="ko" href="https://cityambitions.com/ko/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="it" href="https://cityambitions.com/it/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="nl" href="https://cityambitions.com/nl/guides/how-to-run-a-store-business-sim/">
+<link rel="alternate" hreflang="x-default" href="https://cityambitions.com/guides/how-to-run-a-store-business-sim/">
+<meta name="apple-itunes-app" content="app-id=6812037838">
+<meta name="theme-color" content="#1d4631">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="City Ambitions">
+<meta property="og:title" content="Gérer une boutique en simulation : prix, stock, équipe">
+<meta property="og:description" content="Les bases de la gestion d&#x27;une boutique dans n&#x27;importe quelle simulation d&#x27;entreprise, avec de vrais exemples tirés de City Ambitions : fixer les prix, tenir le stock et prévoir l&#x27;équipe.">
+<meta property="og:url" content="https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/">
+<meta property="og:image" content="https://cityambitions.com/img/og-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="City Ambitions">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cityambitions.com/img/og-fr.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gérer une boutique dans une simulation d'entreprise : conseils sur les prix, le stock et l'équipe", "description": "Les bases de la gestion d'une boutique dans n'importe quelle simulation d'entreprise, avec de vrais exemples tirés de City Ambitions : fixer les prix, tenir le stock et prévoir l'équipe.", "inLanguage": "fr", "url": "https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/", "datePublished": "2026-11-26", "dateModified": "2026-11-26", "image": "https://cityambitions.com/img/og-fr.jpg", "mainEntityOfPage": "https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/", "author": {"@type": "Person", "name": "Tarik Metin Kaya"}, "publisher": {"@type": "Organization", "name": "TMK Tech", "url": "https://cityambitions.com", "logo": {"@type": "ImageObject", "url": "https://cityambitions.com/img/icon-512.png"}}, "about": {"@type": "VideoGame", "name": "City Ambitions"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://cityambitions.com/fr/guides/"}, {"@type": "ListItem", "position": 2, "name": "Gérer une boutique dans une simulation d'entreprise : conseils sur les prix, le stock et l'équipe", "item": "https://cityambitions.com/fr/guides/how-to-run-a-store-business-sim/"}]}</script>
+</head>
+<body data-ga="G-BKH13N7YVM" data-page="guide" data-consent='{&quot;text&quot;: &quot;Nous aimerions compter les visites et les clics avec Google Analytics pour voir ce qui est utilisé sur ce site. Cela dépose des cookies.&quot;, &quot;accept&quot;: &quot;Accepter&quot;, &quot;decline&quot;: &quot;Non merci&quot;, &quot;more&quot;: &quot;Confidentialité&quot;, &quot;privacy&quot;: &quot;/fr/privacy/&quot;}'>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="lang-hint" data-lang-hint data-hints='{&quot;en&quot;: {&quot;text&quot;: &quot;This page is also in English.&quot;, &quot;link&quot;: &quot;Read it in English&quot;, &quot;close&quot;: &quot;Close&quot;}, &quot;tr&quot;: {&quot;text&quot;: &quot;Bu sayfa Türkçe olarak da var.&quot;, &quot;link&quot;: &quot;Türkçe oku&quot;, &quot;close&quot;: &quot;Kapat&quot;}, &quot;de&quot;: {&quot;text&quot;: &quot;Diese Seite gibt es auch auf Deutsch.&quot;, &quot;link&quot;: &quot;Auf Deutsch lesen&quot;, &quot;close&quot;: &quot;Schließen&quot;}, &quot;es&quot;: {&quot;text&quot;: &quot;Esta página también está en español.&quot;, &quot;link&quot;: &quot;Leer en español&quot;, &quot;close&quot;: &quot;Cerrar&quot;}, &quot;pt-BR&quot;: {&quot;text&quot;: &quot;Esta página também está em português.&quot;, &quot;link&quot;: &quot;Ler em português&quot;, &quot;close&quot;: &quot;Fechar&quot;}, &quot;ja&quot;: {&quot;text&quot;: &quot;このページは日本語でもご覧いただけます。&quot;, &quot;link&quot;: &quot;日本語で読む&quot;, &quot;close&quot;: &quot;閉じる&quot;}, &quot;ko&quot;: {&quot;text&quot;: &quot;이 페이지는 한국어로도 볼 수 있습니다.&quot;, &quot;link&quot;: &quot;한국어로 읽기&quot;, &quot;close&quot;: &quot;닫기&quot;}, &quot;it&quot;: {&quot;text&quot;: &quot;Questa pagina è disponibile anche in italiano.&quot;, &quot;link&quot;: &quot;Leggi in italiano&quot;, &quot;close&quot;: &quot;Chiudi&quot;}, &quot;nl&quot;: {&quot;text&quot;: &quot;Deze pagina is ook in het Nederlands beschikbaar.&quot;, &quot;link&quot;: &quot;Lees in het Nederlands&quot;, &quot;close&quot;: &quot;Sluiten&quot;}}'></div>
+<a class="topbar" href="https://discord.gg/a5XcuAMm97" rel="noopener" data-track="discord_click" data-placement="topbar"><svg width="18" height="16" viewBox="0 0 18 16" aria-hidden="true"><path fill="currentColor" d="M2 1h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H8l-4 4v-4H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/></svg><span>Rejoignez la communauté sur Discord</span><span aria-hidden="true">→</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/fr/" aria-label="City Ambitions"><img src="/img/icon-192.png" alt="" width="32" height="32"><span class="brand-name">City Ambitions</span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="/fr/daily/">Quotidien</a><a href="/fr/play/">Jouer le premier jour</a><a href="/fr/guides/" aria-current="page">Guides</a><a href="/fr/wiki/">Wiki</a><a href="/fr/updates/">Nouveautés</a><a href="/fr/press/">Presse</a><a href="https://discord.gg/a5XcuAMm97" rel="noopener" data-track="discord_click" data-placement="nav">Discord</a><div class="nav-langs"><a href="/guides/how-to-run-a-store-business-sim/" hreflang="en">English</a> <a href="/tr/guides/how-to-run-a-store-business-sim/" hreflang="tr">Türkçe</a> <a href="/de/guides/how-to-run-a-store-business-sim/" hreflang="de">Deutsch</a> <a href="/fr/guides/how-to-run-a-store-business-sim/" hreflang="fr">Français</a> <a href="/es/guides/how-to-run-a-store-business-sim/" hreflang="es">Español</a> <a href="/pt-br/guides/how-to-run-a-store-business-sim/" hreflang="pt-BR">Português (Brasil)</a> <a href="/ja/guides/how-to-run-a-store-business-sim/" hreflang="ja">日本語</a> <a href="/ko/guides/how-to-run-a-store-business-sim/" hreflang="ko">한국어</a> <a href="/it/guides/how-to-run-a-store-business-sim/" hreflang="it">Italiano</a> <a href="/nl/guides/how-to-run-a-store-business-sim/" hreflang="nl">Nederlands</a></div></nav>
+    <label class="lang"><span class="skip">Français</span><select data-lang-select aria-label="Language"><option value="/guides/how-to-run-a-store-business-sim/">English</option><option value="/tr/guides/how-to-run-a-store-business-sim/">Türkçe</option><option value="/de/guides/how-to-run-a-store-business-sim/">Deutsch</option><option value="/fr/guides/how-to-run-a-store-business-sim/" selected>Français</option><option value="/es/guides/how-to-run-a-store-business-sim/">Español</option><option value="/pt-br/guides/how-to-run-a-store-business-sim/">Português (Brasil)</option><option value="/ja/guides/how-to-run-a-store-business-sim/">日本語</option><option value="/ko/guides/how-to-run-a-store-business-sim/">한국어</option><option value="/it/guides/how-to-run-a-store-business-sim/">Italiano</option><option value="/nl/guides/how-to-run-a-store-business-sim/">Nederlands</option></select></label>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" data-menu>
+      <span class="skip">Menu</span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap narrow">
+  <p class="crumbs"><a href="/fr/guides/">Tous les guides</a></p><h1>Gérer une boutique dans une simulation d&#x27;entreprise : conseils sur les prix, le stock et l&#x27;équipe</h1><p class="lede">Toute boutique d&#x27;un jeu de gestion se ramène à trois questions : combien demander, combien garder en rayon et combien de personnes mettre à la caisse. Réglez cela, et le reste n&#x27;est que croissance.</p>
+  <p class="muted" style="font-size:.85rem">Mis à jour le 2026-11-26</p>
+</div></section>
+<section style="padding-bottom:80px"><div class="wrap narrow">
+  <article class="prose"><h2>1. Prix : partez du marché, puis écoutez</h2>
+<p>La plupart des simulations donnent à chaque produit un prix du marché : ce que les clients s'attendent à payer. Commencez là. Montez un peu le prix et observez deux choses : combien de clients renoncent, et si le bénéfice du jour augmente.</p>
+<ul>
+  <li>Un prix <em>sous</em> le marché paie rarement, sauf pour écouler un stock ou si la boutique a de la capacité libre.</li>
+  <li>Un prix <em>au-dessus</em> du marché marche quand vous ne pouvez de toute façon pas servir tout le monde : les clients perdus auraient quitté la file.</li>
+  <li>Changez un seul prix à la fois et comparez le résultat du lendemain.</li>
+</ul>
+<figure class="shot"><img src="/img/v3/fr/04_price.webp" width="560" height="1217" alt="Curseurs de prix des produits dans City Ambitions" loading="lazy" decoding="async"><figcaption>Chaque produit a son propre curseur de prix et son prix du marché.</figcaption></figure>
+
+<h2>2. Stock : ne laissez jamais le rayon vide</h2>
+<p>Un rayon vide fait perdre la vente du jour et, dans la plupart des jeux, le client de demain. Un entrepôt plein immobilise la trésorerie. Visez entre les deux :</p>
+<ul>
+  <li>Gardez au moins une journée de ventes en rayon, plus une marge pour les jours chargés.</li>
+  <li>Commandez avant la rupture, pas après : les livraisons prennent du temps.</li>
+  <li>N'achetez en gros que si le coût unitaire baisse assez pour payer le stockage.</li>
+  <li>Pour les produits périssables, commandez peu et souvent.</li>
+</ul>
+
+<h2>3. Équipe : le plafond caché des ventes</h2>
+<p>Les clients qu'on ne peut pas servir s'en vont. Si la boutique est pleine mais que le bénéfice stagne, la limite est sans doute à la caisse.</p>
+<ul>
+  <li>Couvrez d'abord les heures les plus chargées ; la nuit et le petit matin viennent généralement en dernier.</li>
+  <li>Surveillez le moral et traitez les demandes d'augmentation avant les départs.</li>
+  <li>Quand la file est la limite, un prix plus élevé peut rapporter davantage qu'une embauche.</li>
+</ul>
+<figure class="shot"><img src="/img/v3/fr/07_staff.webp" width="560" height="1217" alt="Planning de l'équipe dans City Ambitions" loading="lazy" decoding="async"><figcaption>Quatre créneaux de six heures par jour ; chaque personne en couvre un.</figcaption></figure>
+
+<h2>4. Lisez les comptes chaque jour</h2>
+<p>Le rapport quotidien est le meilleur professeur de toute simulation d'entreprise. Chiffre d'affaires, coût des marchandises, salaires, loyer et impôt disent quelle décision a porté. Dans City Ambitions, c'est la Clôture du jour, à minuit.</p>
+
+<h2>5. Grandissez quand une boutique devient ennuyeuse</h2>
+<p>Quand une boutique tourne toute seule, ouvrez la suivante : un nouveau quartier, un nouveau type de commerce, un import par conteneur pour baisser les coûts ou une <a href="/fr/guides/factory-tycoon-game-iphone/">usine</a> pour fabriquer vos produits.</p>
+
+<h2>Essayez</h2>
+<p>Vous pouvez vous exercer aux prix et au stock avec la première journée de City Ambitions <a href="/fr/play/">dans votre navigateur</a>, ou avec le <a href="/fr/daily/">casse-tête de prix du jour</a>. Tous les chiffres sont dans le <a href="/wiki/">wiki</a> ; pour d'autres jeux, voyez <a href="/fr/guides/business-sim-games-iphone/">les meilleurs jeux de simulation d'entreprise sur iPhone</a>.</p>
+</article>
+  <div class="guide-cta"><h3>Passez à la pratique</h3><p class="muted">Ouvrez City Ambitions sur iPhone, ou entraînez-vous sur le premier jour dans votre navigateur.</p>
+    <div class="btn-row"><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6812037838?pt=128372482&ct=web-fr-guide-how-to-run-a-store-business-sim&mt=8" rel="noopener" data-track="app_store_click" data-placement="guide-how-to-run-a-store-business-sim"><img class="badge" src="/badges/app-store-en.svg" alt="Télécharger City Ambitions dans l&#x27;App Store" width="144" height="48"></a><a class="btn btn-secondary" href="/fr/play/">Jouer le premier jour</a></div></div>
+  <nav class="related" aria-label="Autres guides"><h2>Autres guides</h2><ul class="guide-links"><li><a href="/fr/guides/getting-started/">Bien démarrer : votre première semaine</a></li><li><a href="/fr/guides/factory-tycoon-game-iphone/">Jeu de tycoon d&#x27;usine sur iPhone : fabriquer soi-même ou acheter en gros</a></li><li><a href="/fr/guides/clear-100000-debt-in-180-days/">Comment rembourser 100 000 $ de dette en 180 jours dans City Ambitions</a></li><li><a href="/fr/guides/pricing/">Comment fonctionnent les prix</a></li><li><a href="/fr/guides/regulars-and-store-pulse/">Habitués et Pouls du magasin</a></li><li><a href="/fr/guides/stock-and-storage/">Stock, entrepôt et conteneurs</a></li><li><a href="/fr/guides/staff-and-opening-hours/">Équipe et horaires</a></li><li><a href="/fr/guides/business-sim-games-iphone/">Les meilleurs jeux de simulation d&#x27;entreprise sur iPhone (2026)</a></li><li><a href="/fr/guides/supermarket-simulator-iphone/">Simulateur de supermarché sur iPhone : gérez une épicerie où les produits périment</a></li><li><a href="/fr/guides/offline-business-tycoon-games-iphone/">Jeux de gestion hors ligne sur iPhone, et comment repérer ceux qui sont bourrés de publicités</a></li></ul></nav>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div style="max-width:320px">
+        <p><strong>City Ambitions</strong></p>
+        <p>Une simulation d&#x27;entreprise pour iPhone. Tenez une boutique à New York, fixez chaque prix, effacez la dette familiale.</p>
+        <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6812037838?pt=128372482&ct=web-fr-footer&mt=8" rel="noopener" data-track="app_store_click" data-placement="footer"><img class="badge" src="/badges/app-store-en.svg" alt="Télécharger City Ambitions dans l&#x27;App Store" width="144" height="48"></a>
+      </div>
+      <div><p><strong>Le jeu</strong></p><ul>
+        <li><a href="/fr/play/">Jouer le premier jour</a></li>
+        <li><a href="/fr/guides/">Guides</a></li>
+        <li><a href="/fr/wiki/">Wiki</a></li>
+        <li><a href="/fr/updates/">Nouveautés</a></li>
+      </ul></div>
+      <div><p><strong>Aide</strong></p><ul>
+        <li><a href="/fr/support/">Assistance</a></li>
+        <li><a href="/fr/press/">Kit presse</a></li>
+        <li><a href="mailto:tmkdevcomp@gmail.com">Contact</a></li>
+        <li><a href="https://discord.gg/a5XcuAMm97" rel="noopener" data-track="discord_click" data-placement="footer">Discord</a></li>
+      </ul></div>
+      <div><p><strong>Mentions</strong></p><ul>
+        <li><a href="/fr/privacy/">Confidentialité</a></li>
+        <li><a href="#" data-consent-open>Préférences cookies</a></li>
+      </ul></div>
+    </div>
+    <p class="langs"><strong>Langues:</strong>&nbsp; <a href="/guides/how-to-run-a-store-business-sim/" hreflang="en">English</a> <a href="/tr/guides/how-to-run-a-store-business-sim/" hreflang="tr">Türkçe</a> <a href="/de/guides/how-to-run-a-store-business-sim/" hreflang="de">Deutsch</a> <a href="/fr/guides/how-to-run-a-store-business-sim/" hreflang="fr">Français</a> <a href="/es/guides/how-to-run-a-store-business-sim/" hreflang="es">Español</a> <a href="/pt-br/guides/how-to-run-a-store-business-sim/" hreflang="pt-BR">Português (Brasil)</a> <a href="/ja/guides/how-to-run-a-store-business-sim/" hreflang="ja">日本語</a> <a href="/ko/guides/how-to-run-a-store-business-sim/" hreflang="ko">한국어</a> <a href="/it/guides/how-to-run-a-store-business-sim/" hreflang="it">Italiano</a> <a href="/nl/guides/how-to-run-a-store-business-sim/" hreflang="nl">Nederlands</a></p>
+    <p class="fine">City Ambitions est un jeu indépendant de Tarik Metin Kaya (TMK Tech). Apple, iPhone et App Store sont des marques d'Apple Inc., déposées aux États-Unis et dans d'autres pays.</p>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>
