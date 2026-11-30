@@ -181,3 +181,33 @@
     });
   });
 })();
+
+// Countdown to the next version (SITE-17). The target is a fixed instant, so every visitor sees the
+// same time left; once it passes, the box says the version is rolling out.
+(function () {
+  var boxes = document.querySelectorAll("[data-countdown]");
+  if (!boxes.length) return;
+  function tick() {
+    boxes.forEach(function (box) {
+      var left = new Date(box.getAttribute("data-countdown")).getTime() - Date.now();
+      if (!(left > 0)) {
+        box.classList.add("done");
+        var label = box.querySelector(".cd-label");
+        if (label) label.textContent = box.getAttribute("data-done") || label.textContent;
+        var note = box.querySelector(".cd-note");
+        if (note) note.hidden = true;
+        return;
+      }
+      var mins = Math.floor(left / 60000);
+      var parts = { d: Math.floor(mins / 1440), h: Math.floor((mins % 1440) / 60), m: mins % 60 };
+      Object.keys(parts).forEach(function (k) {
+        var el = box.querySelector('[data-cd="' + k + '"]');
+        if (el) el.textContent = String(parts[k]);
+      });
+      var row = box.querySelector(".cd-row");
+      if (row) row.removeAttribute("aria-hidden");
+    });
+  }
+  tick();
+  setInterval(tick, 30000);
+})();
