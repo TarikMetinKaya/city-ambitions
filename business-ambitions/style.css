@@ -1,0 +1,121 @@
+/* Business Ambitions: the fine print. Same paper, ink and type as the game (app/lib/theme/tokens.dart). */
+@font-face { font-family: "Archivo"; src: url("fonts/Archivo-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --paper: #f6f1e7;
+  --card: #fffdf8;
+  --ink: #1b1612;
+  --muted: #6b6459;
+  --red: #c8452c;
+  --yellow: #ffc531;
+  --rule: #1b1612;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans CJK", sans-serif;
+  overflow-wrap: break-word;
+}
+h1, h2 { hyphens: auto; }
+
+.sheet { max-width: 720px; margin: 0 auto; padding: 18px 18px 56px; }
+
+/* Masthead: newspaper nameplate between a thick and a thin rule. */
+.masthead { text-align: center; padding-top: 6px; }
+.masthead .ears { display: flex; justify-content: space-between; font: 700 11px/1.2 "Inter", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.masthead .name {
+  display: block; margin: 6px 0 4px; color: var(--ink); text-decoration: none;
+  font: 900 clamp(30px, 9vw, 52px)/1 "Archivo", "Inter", sans-serif; letter-spacing: -.02em; text-transform: uppercase;
+}
+.masthead .rule-thick { border-top: 4px solid var(--rule); margin: 8px 0 2px; }
+.masthead .rule-thin { border-top: 1px solid var(--rule); margin: 0 0 8px; }
+
+nav.sections { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; font: 700 12px/1.4 "Inter", sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+nav.sections a { color: var(--ink); text-decoration: none; padding: 8px 2px; border-bottom: 2px solid transparent; }
+nav.sections a[aria-current="page"] { border-bottom-color: var(--ink); }
+nav.sections a:hover, nav.sections a:focus-visible { border-bottom-color: var(--red); }
+
+nav.langs { margin: 10px 0 0; padding: 8px 0; border-top: 1px dashed var(--muted); border-bottom: 1px dashed var(--muted); display: flex; flex-wrap: wrap; gap: 2px 12px; justify-content: center; font: 600 13px/1.6 "Inter", sans-serif; }
+nav.langs a { color: var(--muted); text-decoration: none; padding: 4px 2px; }
+nav.langs a[aria-current="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+main { margin-top: 22px; }
+
+.kicker { font: 800 12px/1.2 "Inter", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 0 0 6px; }
+h1 { font: 900 clamp(30px, 8vw, 44px)/1.05 "Archivo", "Inter", sans-serif; letter-spacing: -.01em; margin: 0 0 8px; }
+.dateline { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+
+h2 {
+  font: 800 21px/1.2 "Archivo", "Inter", sans-serif; margin: 34px 0 10px; padding-top: 10px;
+  border-top: 2px solid var(--rule);
+}
+h3 { font: 700 16px/1.3 "Inter", sans-serif; margin: 20px 0 6px; }
+
+p, li { max-width: 66ch; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+a { color: var(--ink); text-decoration-color: var(--red); text-underline-offset: 3px; }
+strong { font-weight: 700; }
+
+/* "In short" box: printed box with a hard 3/3 shadow, like the game's link rows. */
+.box {
+  background: var(--card); border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+  padding: 14px 16px; margin: 18px 0 8px;
+}
+.box > :first-child { margin-top: 0; }
+.box > :last-child { margin-bottom: 0; }
+.box .label { font: 800 12px/1.2 "Inter", sans-serif; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 6px; }
+
+/* Ledger table: who handles what. Stacks on narrow phones. */
+table.ledger { width: 100%; border-collapse: collapse; font-size: 14px; margin: 10px 0; }
+table.ledger th { text-align: left; font: 800 11px/1.3 "Inter", sans-serif; letter-spacing: .1em; text-transform: uppercase; border-bottom: 2px solid var(--ink); padding: 6px 8px 6px 0; }
+table.ledger td { vertical-align: top; border-bottom: 1px solid #cfc6b6; padding: 8px 8px 8px 0; }
+table.ledger td:first-child { font-weight: 700; white-space: nowrap; }
+@media (max-width: 560px) {
+  table.ledger thead { display: none; }
+  table.ledger, table.ledger tbody, table.ledger tr, table.ledger td { display: block; width: 100%; }
+  table.ledger tr { border-bottom: 1px solid #cfc6b6; padding: 8px 0; }
+  table.ledger td { border: 0; padding: 2px 0; white-space: normal; }
+}
+
+ol.steps { counter-reset: step; list-style: none; padding: 0; }
+ol.steps li { counter-increment: step; position: relative; padding-left: 40px; margin: 12px 0; min-height: 28px; }
+ol.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px;
+  display: grid; place-items: center; background: var(--ink); color: var(--paper); font: 800 14px/1 "Archivo", sans-serif;
+}
+
+.path { font-weight: 700; }
+
+/* Index: the game's link rows (2 px ink border, hard 3/3 shadow, chevron). */
+ul.rows { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 12px; }
+ul.rows a {
+  display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 0 14px;
+  background: var(--card); border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink); text-decoration: none; font: 800 19px/1.2 "Archivo", "Inter", sans-serif;
+}
+ul.rows a::after { content: ""; width: 9px; height: 9px; border-top: 3px solid var(--ink); border-right: 3px solid var(--ink); transform: rotate(45deg); margin-left: 12px; flex: none; }
+ul.rows a:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+.button {
+  display: inline-block; margin: 6px 0; padding: 12px 18px; min-height: 48px;
+  background: var(--ink); color: var(--paper); text-decoration: none; font: 800 15px/1.5 "Inter", sans-serif;
+  border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--red);
+}
+.button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--red); }
+
+/* Draft builds only: a value the owner has not filled in yet. Release builds refuse to build with these. */
+mark.unset { background: var(--yellow); color: var(--ink); font-weight: 800; padding: 0 4px; }
+
+footer { margin-top: 44px; padding-top: 10px; border-top: 4px double var(--ink); font-size: 13px; color: var(--muted); text-align: center; }
+footer a { color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { .button:active, ul.rows a:active { transform: none; } }
+nav.sections .en-only { font-size: 9px; letter-spacing: .08em; color: var(--muted); margin-left: 2px; vertical-align: 1px; }
