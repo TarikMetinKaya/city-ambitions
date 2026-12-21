@@ -119,3 +119,19 @@ footer a { color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { .button:active, ul.rows a:active { transform: none; } }
 nav.sections .en-only { font-size: 9px; letter-spacing: .08em; color: var(--muted); margin-left: 2px; vertical-align: 1px; }
+
+/* Front page (index): a lead story beside a framed phone screen, then two columns of short stories. */
+.lead { display: grid; gap: 20px; align-items: center; }
+.lead h1 { hyphens: manual; font-size: clamp(28px, 7.6vw, 44px); }
+.lede { font-size: 18px; line-height: 1.5; margin: 12px 0; }
+.stamp { display: inline-block; margin: 6px 0 0; padding: 5px 10px; border: 2px solid var(--ink); background: var(--yellow); font: 800 12px/1.3 "Inter", sans-serif; letter-spacing: .1em; text-transform: uppercase; transform: rotate(-1.5deg); }
+figure.shot { margin: 0; }
+figure.shot img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); background: var(--card); }
+.lead figure.shot { max-width: 260px; margin: 0 auto; }
+.stories { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 18px; margin-top: 16px; }
+.stories h3 { font: 800 18px/1.2 "Archivo", "Inter", sans-serif; margin: 14px 0 4px; }
+.stories p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #3b352e; }
+@media (min-width: 620px) {
+  .lead { grid-template-columns: 1fr 250px; gap: 30px; }
+  .stories { grid-template-columns: repeat(3, 1fr); gap: 30px 24px; }
+}
