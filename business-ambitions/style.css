@@ -135,3 +135,6 @@ figure.shot img { display: block; width: 100%; height: auto; border: 2px solid v
   .lead { grid-template-columns: 1fr 250px; gap: 30px; }
   .stories { grid-template-columns: repeat(3, 1fr); gap: 30px 24px; }
 }
+.stories h3 { margin-bottom: 0; }
+.about h3 { font: 800 12px/1.2 "Inter", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 22px 0 4px; }
+.about p { margin: 6px 0; }
