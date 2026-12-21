@@ -111,12 +111,17 @@
 <h3>Ratings</h3>
 <p>The game may show the system rating prompt of the App Store or Google Play. Your rating goes to Apple or Google, not to us.</p>
 
+<h3>Game record on our server</h3>
+<p>To see how players progress and where the game is hard or broken, our server keeps a record of your game under your anonymous ID: when you first and last played, platform, game version, language, country (from your device's region setting or from your connection; your IP address is not stored), day of play, sessions and minutes played, fortune and income, companies and opening-guide step, Gold balance and Gold bought, earned and spent, purchases (product, price, store and refunds, as reported by RevenueCat), rewarded ads watched by placement, and whether you have the Ad-Free Pass or Home Delivery. It also keeps a short timeline of key moments (such as opening the game, a guide step, a purchase or a rewarded ad): only the newest 300, each removed after 180 days. It holds no name, email, device ID or advertising ID, and only we can read it. It follows the play statistics setting: when you turn that off, the record and timeline are deleted and nothing more is sent. Legal basis: our legitimate interest in keeping the game working and improving it.</p>
+<p>If you pre-registered on Google Play, our server checks the pre-registration gift with RevenueCat and keeps a one-way code made from the Google Play order number so the gift is given only once. When you delete your account, this code is kept without your anonymous ID.</p>
+
 <h2>2. Who handles your data</h2>
 <table class="ledger">
   <thead><tr><th>Provider</th><th>What for</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Anonymous account, Rich List, auctions, feedback storage (Firestore, Cloud Functions), play statistics (Analytics), crash reports (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Purchase records, Home Delivery, clock check and Rich List checks on our server (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Game record and timeline, pre-registration gift check (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Showing and measuring ads</td></tr>
     <tr><td>RevenueCat</td><td>Confirming purchases and subscriptions</td></tr>
     <tr><td>Apple, Google</td><td>Payments, Game Center, Google Play Games, rating prompt</td></tr>
@@ -137,6 +142,7 @@
   <li>Game data on your device: until you delete the game or your account.</li>
   <li>Account, Rich List, public name, auctions and feedback: until you delete your account. Name reports and moderation records are kept while needed to review them and are removed when the reported account is deleted.</li>
   <li>Purchase records, Home Delivery records and Rich List check records on our server: until you delete your account.</li>
+  <li>Game record on our server: until you delete your account or turn play statistics off; timeline entries are removed after 180 days. The pre-registration code: kept without your ID so the gift is not given twice.</li>
   <li>Play statistics: kept in Google Analytics for the shortest period it offers (2 months). Crash reports: kept by Crashlytics for up to 90 days.</li>
   <li>Purchase records: kept by Apple, Google and RevenueCat as needed for purchases, refunds and the law.</li>
 </ul>
@@ -146,6 +152,8 @@
 <p>Deleting your account does not cancel a subscription: Home Delivery is billed by Apple or Google until you cancel it in your store account.</p>
 
 <p>Deleting your account also deletes the purchase records, Home Delivery records and Rich List check records on our server. Your purchases themselves stay with Apple or Google and can be restored with the same store account.</p>
+
+<p>Deleting your account also deletes your game record and timeline on our server.</p>
 
 <h2>6. Your rights</h2>
 <p><strong>EU, EEA and UK:</strong> you can ask to access, correct, delete or receive a copy of your data, to restrict or object to processing, and to withdraw consent. You can also complain to your data protection authority.</p>

@@ -112,12 +112,17 @@
 <h3>Valoraciones</h3>
 <p>El juego puede mostrar la ventana de valoración del sistema de App Store o Google Play. Tu valoración va a Apple o Google, no a nosotros.</p>
 
+<h3>Registro de tu partida en nuestro servidor</h3>
+<p>Para ver cómo avanzan los jugadores y dónde el juego es difícil o falla, nuestro servidor guarda un registro de tu partida con tu ID anónimo: cuándo jugaste por primera y por última vez, plataforma, versión del juego, idioma, país (según la región de tu dispositivo o tu conexión; no se guarda tu dirección IP), día de juego, sesiones y minutos jugados, fortuna e ingresos, empresas y paso de la guía inicial, saldo de Gold y Gold comprado, ganado y gastado, compras (producto, precio, tienda y reembolsos, según RevenueCat), anuncios con recompensa vistos por ubicación y si tienes el Ad-Free Pass o Home Delivery. También guarda una breve cronología de momentos clave (por ejemplo, abrir el juego, un paso de la guía, una compra o un anuncio con recompensa): solo los 300 más recientes, y cada uno se borra a los 180 días. No contiene nombre, correo, ID del dispositivo ni ID de publicidad, y solo nosotros podemos leerlo. Sigue el ajuste de estadísticas de juego: si lo desactivas, el registro y la cronología se borran y no se envía nada más. Base legal: nuestro interés legítimo en mantener y mejorar el juego.</p>
+<p>Si te prerregistraste en Google Play, nuestro servidor comprueba el regalo de prerregistro con RevenueCat y guarda un código irreversible creado a partir del número de pedido de Google Play para que el regalo se entregue una sola vez. Si eliminas tu cuenta, este código se conserva sin tu ID anónimo.</p>
+
 <h2>2. Quién trata tus datos</h2>
 <table class="ledger">
   <thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Cuenta anónima, Lista de ricos, subastas, comentarios (Firestore, Cloud Functions), estadísticas de juego (Analytics), informes de fallos (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Registros de compra, Home Delivery, comprobación del reloj y comprobaciones de la Lista de ricos en nuestro servidor (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Registro y cronología de la partida, comprobación del regalo de prerregistro (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Mostrar y medir anuncios</td></tr>
     <tr><td>RevenueCat</td><td>Confirmar compras y suscripciones</td></tr>
     <tr><td>Apple, Google</td><td>Pagos, Game Center, Google Play Juegos, ventana de valoración</td></tr>
@@ -138,6 +143,7 @@
   <li>Datos del juego en tu dispositivo: hasta que borres el juego o tu cuenta.</li>
   <li>Cuenta, Lista de ricos, nombre público, subastas y comentarios: hasta que borres tu cuenta. Las denuncias de nombres y los registros de moderación se conservan mientras sea necesario revisarlos y se eliminan cuando se borra la cuenta denunciada.</li>
   <li>Registros de compra, de Home Delivery y de comprobación de la Lista de ricos en nuestro servidor: hasta que elimines tu cuenta.</li>
+  <li>Registro de la partida en nuestro servidor: hasta que elimines tu cuenta o desactives las estadísticas de juego; las entradas de la cronología se borran a los 180 días. El código de prerregistro: se conserva sin tu ID para que el regalo no se entregue dos veces.</li>
   <li>Estadísticas de juego: en Google Analytics durante el plazo más corto que ofrece (2 meses). Informes de fallos: en Crashlytics hasta 90 días.</li>
   <li>Registros de compra: en Apple, Google y RevenueCat el tiempo necesario para compras, reembolsos y la ley.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Borrar la cuenta no cancela una suscripción: Apple o Google siguen cobrando Home Delivery hasta que la canceles en tu cuenta de la tienda.</p>
 
 <p>Eliminar tu cuenta también elimina los registros de compra, de Home Delivery y de comprobación de la Lista de ricos de nuestro servidor. Tus compras en sí siguen en Apple o Google y se pueden restaurar con la misma cuenta de la tienda.</p>
+
+<p>Eliminar tu cuenta también elimina el registro y la cronología de tu partida en nuestro servidor.</p>
 
 <h2>6. Tus derechos</h2>
 <p><strong>UE, EEE y Reino Unido:</strong> puedes pedir acceso, rectificación, supresión o una copia de tus datos, limitar el tratamiento u oponerte a él y retirar tu consentimiento. También puedes reclamar ante tu autoridad de protección de datos.</p>

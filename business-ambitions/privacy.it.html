@@ -112,12 +112,17 @@
 <h3>Valutazioni</h3>
 <p>Il gioco può mostrare la finestra di valutazione di sistema dell'App Store o di Google Play. La valutazione va ad Apple o Google, non a noi.</p>
 
+<h3>Scheda di gioco sul nostro server</h3>
+<p>Per capire come avanzano i giocatori e dove il gioco è difficile o non funziona, il nostro server tiene una scheda della tua partita con il tuo ID anonimo: quando hai giocato la prima e l'ultima volta, piattaforma, versione del gioco, lingua, paese (dall'impostazione della regione del dispositivo o dalla connessione; il tuo indirizzo IP non viene salvato), giorno di gioco, sessioni e minuti giocati, patrimonio e reddito, aziende e passo della guida iniziale, saldo di Gold e Gold acquistato, guadagnato e speso, acquisti (prodotto, prezzo, store e rimborsi, come comunicati da RevenueCat), annunci con premio guardati per posizione e se hai l'Ad-Free Pass o Home Delivery. Conserva anche una breve cronologia dei momenti chiave (per esempio l'apertura del gioco, un passo della guida, un acquisto o un annuncio con premio): solo i 300 più recenti, ognuno cancellato dopo 180 giorni. Non contiene nome, email, ID del dispositivo né ID pubblicitario, e solo noi possiamo leggerla. Segue l'impostazione delle statistiche di gioco: se la disattivi, scheda e cronologia vengono cancellate e non viene inviato altro. Base giuridica: il nostro legittimo interesse a far funzionare e migliorare il gioco.</p>
+<p>Se ti sei preregistrato su Google Play, il nostro server verifica il regalo di preregistrazione con RevenueCat e conserva un codice irreversibile ricavato dal numero d'ordine di Google Play, così il regalo viene dato una sola volta. Se elimini l'account, questo codice resta senza il tuo ID anonimo.</p>
+
 <h2>2. Chi tratta i tuoi dati</h2>
 <table class="ledger">
   <thead><tr><th>Fornitore</th><th>Per cosa</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Account anonimo, Lista dei ricchi, aste, feedback (Firestore, Cloud Functions), statistiche di gioco (Analytics), rapporti sugli arresti (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Registri di acquisto, Home Delivery, controllo dell'orologio e controlli della Lista dei ricchi sul nostro server (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Scheda e cronologia di gioco, verifica del regalo di preregistrazione (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Mostrare e misurare gli annunci</td></tr>
     <tr><td>RevenueCat</td><td>Confermare acquisti e abbonamenti</td></tr>
     <tr><td>Apple, Google</td><td>Pagamenti, Game Center, Google Play Giochi, finestra di valutazione</td></tr>
@@ -138,6 +143,7 @@
   <li>Dati di gioco sul dispositivo: finché non elimini il gioco o l'account.</li>
   <li>Account, Lista dei ricchi, nome pubblico, aste e feedback: finché non elimini l'account. Segnalazioni dei nomi e registri di moderazione restano finché servono per l'esame e sono rimossi quando l'account segnalato viene eliminato.</li>
   <li>Registri di acquisto, di Home Delivery e dei controlli della Lista dei ricchi sul nostro server: finché non elimini il tuo account.</li>
+  <li>Scheda di gioco sul nostro server: finché non elimini l'account o disattivi le statistiche di gioco; le voci della cronologia vengono cancellate dopo 180 giorni. Il codice di preregistrazione: conservato senza il tuo ID perché il regalo non venga dato due volte.</li>
   <li>Statistiche di gioco: in Google Analytics per il periodo più breve disponibile (2 mesi). Rapporti sugli arresti: fino a 90 giorni in Crashlytics.</li>
   <li>Registri degli acquisti: presso Apple, Google e RevenueCat per quanto necessario per acquisti, rimborsi e obblighi di legge.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Eliminare l'account non annulla un abbonamento: Home Delivery viene addebitato da Apple o Google finché non lo annulli nel tuo account dello store.</p>
 
 <p>Eliminare l'account elimina anche i registri di acquisto, di Home Delivery e dei controlli della Lista dei ricchi sul nostro server. I tuoi acquisti restano presso Apple o Google e si possono ripristinare con lo stesso account dello store.</p>
+
+<p>Eliminare l'account elimina anche la scheda e la cronologia di gioco sul nostro server.</p>
 
 <h2>6. I tuoi diritti</h2>
 <p><strong>UE, SEE e Regno Unito:</strong> puoi chiedere accesso, rettifica, cancellazione o copia dei tuoi dati, limitare il trattamento od opporti, e revocare il consenso. Puoi anche presentare reclamo all'autorità di protezione dei dati (in Italia, il Garante per la protezione dei dati personali).</p>

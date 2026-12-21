@@ -112,12 +112,17 @@
 <h3>评分</h3>
 <p>本游戏可能会显示 App Store 或 Google Play 的系统评分窗口。你的评分发送给 Apple 或 Google，而不是我们。</p>
 
+<h3>我们服务器上的游戏记录</h3>
+<p>为了解玩家如何推进、游戏在哪里过难或出错，我们的服务器会以你的匿名 ID 保存一份游戏记录：首次和最近一次游玩的时间、平台、游戏版本、语言、国家/地区（根据设备的地区设置或你的连接判断，不保存 IP 地址本身）、游戏天数、会话次数和游玩分钟数、财富和收入、公司数量和新手引导进度、Gold 余额以及购买、获得和花费的 Gold、购买（商品、价格、商店、退款，来自 RevenueCat 的通知）、按位置统计的已观看奖励广告，以及你是否拥有 Ad-Free Pass 或 Home Delivery。此外还保存一份关键时刻的简短时间线（例如打开游戏、引导步骤、一次购买或一次奖励广告）：只保留最新的 300 条，每条在 180 天后删除。其中不含姓名、电子邮件、设备 ID 或广告 ID，只有我们可以读取。它遵循游戏统计设置：关闭后，记录和时间线会被删除，不再发送任何内容。法律依据：我们维持和改进游戏的正当利益。</p>
+<p>如果你在 Google Play 上预约过本游戏，我们的服务器会通过 RevenueCat 核实预约礼物，并保存一个由 Google Play 订单号生成的不可逆代码，确保礼物只发放一次。删除账户后，该代码会在不含你匿名 ID 的情况下保留。</p>
+
 <h2>2. 谁处理你的数据</h2>
 <table class="ledger">
   <thead><tr><th>服务商</th><th>用途</th></tr></thead>
   <tbody>
     <tr><td>Google（Firebase）</td><td>匿名账户、富豪榜、拍卖、反馈存储（Firestore、Cloud Functions）、游戏统计（Analytics）、崩溃报告（Crashlytics）</td></tr>
     <tr><td>Google（Firebase）</td><td>我们服务器上的购买记录、Home Delivery、时钟检查和富豪榜检查（Cloud Functions、Firestore）</td></tr>
+    <tr><td>Google（Firebase）</td><td>游戏记录和时间线、预约礼物核实（Cloud Functions、Firestore）</td></tr>
     <tr><td>Unity Technologies</td><td>展示和衡量广告</td></tr>
     <tr><td>RevenueCat</td><td>确认购买和订阅</td></tr>
     <tr><td>Apple、Google</td><td>支付、Game Center、Google Play 游戏、评分窗口</td></tr>
@@ -138,6 +143,7 @@
   <li>设备上的游戏数据：直到你删除游戏或账户。</li>
   <li>账户、富豪榜、公开名称、拍卖和反馈：直到你删除账户。名称举报和审核记录在审核所需期间保存，被举报账户删除时一并删除。</li>
   <li>我们服务器上的购买记录、Home Delivery 记录和富豪榜检查记录：保存到你删除账户为止。</li>
+  <li>我们服务器上的游戏记录：保存到你删除账户或关闭游戏统计为止；时间线条目在 180 天后删除。预约代码：在不含你 ID 的情况下保留，防止礼物重复发放。</li>
   <li>游戏统计：在 Google Analytics 中保存其提供的最短期限（2 个月）。崩溃报告：在 Crashlytics 中最多保存 90 天。</li>
   <li>购买记录：由 Apple、Google 和 RevenueCat 根据购买、退款和法律需要保存。</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>删除账户不会取消订阅：在你于商店账户中取消之前，Apple 或 Google 会继续收取 Home Delivery 费用。</p>
 
 <p>删除账户也会删除我们服务器上的购买记录、Home Delivery 记录和富豪榜检查记录。购买本身仍保留在 Apple 或 Google，可以用同一个商店账户恢复。</p>
+
+<p>删除账户也会删除我们服务器上你的游戏记录和时间线。</p>
 
 <h2>6. 你的权利</h2>
 <p><strong>欧盟、欧洲经济区和英国：</strong>你可以要求访问、更正、删除你的数据或获取副本，限制处理或提出反对，并撤回同意。你也可以向数据保护监管机构投诉。</p>

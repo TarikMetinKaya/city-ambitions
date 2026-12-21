@@ -112,12 +112,17 @@
 <h3>Notes</h3>
 <p>Le jeu peut afficher la fenêtre de notation système de l'App Store ou de Google Play. Ta note va à Apple ou à Google, pas à nous.</p>
 
+<h3>Fiche de partie sur notre serveur</h3>
+<p>Pour voir comment les joueurs progressent et où le jeu est difficile ou défaillant, notre serveur tient une fiche de ta partie sous ton ID anonyme : première et dernière partie, plateforme, version du jeu, langue, pays (d'après le réglage de région de ton appareil ou ta connexion ; ton adresse IP n'est pas conservée), jour de jeu, sessions et minutes jouées, fortune et revenus, entreprises et étape du guide de départ, solde de Gold et Gold acheté, gagné et dépensé, achats (produit, prix, store et remboursements, tels que signalés par RevenueCat), publicités récompensées regardées par emplacement, et si tu as l'Ad-Free Pass ou Home Delivery. Elle garde aussi une courte chronologie des moments clés (par exemple ouvrir le jeu, une étape du guide, un achat ou une publicité récompensée) : seulement les 300 plus récents, chacun supprimé après 180 jours. Elle ne contient ni nom, ni e-mail, ni identifiant d'appareil ou publicitaire, et nous seuls pouvons la lire. Elle suit le réglage des stats de jeu : si tu le désactives, la fiche et la chronologie sont supprimées et plus rien n'est envoyé. Base légale : notre intérêt légitime à faire fonctionner et améliorer le jeu.</p>
+<p>Si tu t'es préinscrit sur Google Play, notre serveur vérifie le cadeau de préinscription auprès de RevenueCat et conserve un code irréversible tiré du numéro de commande Google Play, pour que le cadeau ne soit donné qu'une fois. Si tu supprimes ton compte, ce code est conservé sans ton ID anonyme.</p>
+
 <h2>2. Qui traite tes données</h2>
 <table class="ledger">
   <thead><tr><th>Prestataire</th><th>Pour quoi</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Compte anonyme, Classement des fortunes, enchères, avis (Firestore, Cloud Functions), stats de jeu (Analytics), rapports de plantage (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Registres d'achat, Home Delivery, vérification de l'horloge et vérifications du Classement des fortunes sur notre serveur (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Fiche et chronologie de partie, vérification du cadeau de préinscription (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Afficher et mesurer les publicités</td></tr>
     <tr><td>RevenueCat</td><td>Confirmer les achats et abonnements</td></tr>
     <tr><td>Apple, Google</td><td>Paiements, Game Center, Google Play Jeux, fenêtre de notation</td></tr>
@@ -138,6 +143,7 @@
   <li>Données de jeu sur ton appareil : jusqu'à la suppression du jeu ou de ton compte.</li>
   <li>Compte, classement, nom public, enchères et avis : jusqu'à la suppression de ton compte. Les signalements de noms et les registres de modération sont gardés le temps de leur examen et supprimés avec le compte signalé.</li>
   <li>Registres d'achat, de Home Delivery et de vérification du Classement des fortunes sur notre serveur : jusqu'à la suppression de ton compte.</li>
+  <li>Fiche de partie sur notre serveur : jusqu'à la suppression de ton compte ou la désactivation des stats de jeu ; les entrées de la chronologie sont supprimées après 180 jours. Le code de préinscription : conservé sans ton ID pour que le cadeau ne soit pas donné deux fois.</li>
   <li>Stats de jeu : dans Google Analytics pour la durée la plus courte proposée (2 mois). Rapports de plantage : jusqu'à 90 jours dans Crashlytics.</li>
   <li>Registres d'achats : chez Apple, Google et RevenueCat, aussi longtemps que nécessaire pour les achats, remboursements et obligations légales.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Supprimer le compte n'annule pas un abonnement : Home Delivery est facturé par Apple ou Google jusqu'à ce que tu l'annules dans ton compte du store.</p>
 
 <p>Supprimer ton compte supprime aussi les registres d'achat, de Home Delivery et de vérification du Classement des fortunes sur notre serveur. Tes achats eux-mêmes restent chez Apple ou Google et peuvent être restaurés avec le même compte du store.</p>
+
+<p>Supprimer ton compte supprime aussi la fiche et la chronologie de ta partie sur notre serveur.</p>
 
 <h2>6. Tes droits</h2>
 <p><strong>UE, EEE et Royaume-Uni :</strong> tu peux demander l'accès, la rectification, l'effacement ou une copie de tes données, limiter le traitement ou t'y opposer et retirer ton consentement. Tu peux aussi saisir ton autorité de protection des données (en France, la CNIL).</p>

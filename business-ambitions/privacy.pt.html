@@ -112,12 +112,17 @@
 <h3>Avaliações</h3>
 <p>O jogo pode mostrar a janela de avaliação do sistema da App Store ou do Google Play. Sua avaliação vai para a Apple ou o Google, não para nós.</p>
 
+<h3>Ficha do jogo no nosso servidor</h3>
+<p>Para ver como os jogadores avançam e onde o jogo é difícil ou falha, nosso servidor mantém uma ficha do seu jogo com o seu ID anônimo: quando você jogou pela primeira e pela última vez, plataforma, versão do jogo, idioma, país (pela configuração de região do aparelho ou pela sua conexão; seu endereço IP não é guardado), dia de jogo, sessões e minutos jogados, fortuna e renda, empresas e etapa do guia inicial, saldo de Gold e Gold comprado, ganho e gasto, compras (produto, preço, loja e reembolsos, conforme informado pela RevenueCat), anúncios premiados assistidos por posição e se você tem o Ad-Free Pass ou o Home Delivery. Também guarda uma linha do tempo curta de momentos importantes (por exemplo, abrir o jogo, uma etapa do guia, uma compra ou um anúncio premiado): só os 300 mais recentes, e cada um é apagado após 180 dias. Não contém nome, e-mail, ID do aparelho nem ID de publicidade, e só nós podemos lê-la. Ela segue a configuração de estatísticas de jogo: se você desativá-la, a ficha e a linha do tempo são apagadas e nada mais é enviado. Base legal: nosso interesse legítimo em manter e melhorar o jogo.</p>
+<p>Se você fez pré-registro no Google Play, nosso servidor verifica o presente de pré-registro com a RevenueCat e guarda um código irreversível gerado a partir do número do pedido do Google Play, para que o presente seja dado só uma vez. Se você excluir sua conta, esse código é mantido sem o seu ID anônimo.</p>
+
 <h2>2. Quem trata seus dados</h2>
 <table class="ledger">
   <thead><tr><th>Fornecedor</th><th>Para quê</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Conta anônima, Lista dos ricos, leilões, feedback (Firestore, Cloud Functions), estatísticas de jogo (Analytics), relatórios de falhas (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Registros de compra, Home Delivery, verificação do relógio e verificações da Lista dos ricos no nosso servidor (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Ficha e linha do tempo do jogo, verificação do presente de pré-registro (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Exibir e medir anúncios</td></tr>
     <tr><td>RevenueCat</td><td>Confirmar compras e assinaturas</td></tr>
     <tr><td>Apple, Google</td><td>Pagamentos, Game Center, Google Play Games, janela de avaliação</td></tr>
@@ -138,6 +143,7 @@
   <li>Dados do jogo no aparelho: até você excluir o jogo ou a conta.</li>
   <li>Conta, Lista dos ricos, nome público, leilões e feedback: até você excluir a conta. Denúncias de nomes e registros de moderação ficam enquanto forem necessários para análise e são removidos quando a conta denunciada é excluída.</li>
   <li>Registros de compra, do Home Delivery e das verificações da Lista dos ricos no nosso servidor: até você excluir sua conta.</li>
+  <li>Ficha do jogo no nosso servidor: até você excluir sua conta ou desativar as estatísticas de jogo; os itens da linha do tempo são apagados após 180 dias. O código de pré-registro: mantido sem o seu ID para que o presente não seja dado duas vezes.</li>
   <li>Estatísticas de jogo: no Google Analytics pelo menor prazo oferecido (2 meses). Relatórios de falhas: até 90 dias no Crashlytics.</li>
   <li>Registros de compras: com Apple, Google e RevenueCat pelo tempo necessário para compras, reembolsos e a lei.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Excluir a conta não cancela uma assinatura: o Home Delivery continua sendo cobrado pela Apple ou pelo Google até você cancelar na sua conta da loja.</p>
 
 <p>Excluir sua conta também exclui os registros de compra, do Home Delivery e das verificações da Lista dos ricos no nosso servidor. As compras em si continuam na Apple ou no Google e podem ser restauradas com a mesma conta da loja.</p>
+
+<p>Excluir sua conta também exclui a ficha e a linha do tempo do seu jogo no nosso servidor.</p>
 
 <h2>6. Seus direitos</h2>
 <p><strong>UE, EEE, Reino Unido e Brasil (LGPD):</strong> você pode pedir acesso, correção, exclusão ou cópia dos seus dados, limitar ou se opor ao tratamento e retirar o consentimento. Também pode reclamar à autoridade de proteção de dados (no Brasil, a ANPD).</p>

@@ -112,12 +112,17 @@
 <h3>Puanlar</h3>
 <p>Oyun App Store ya da Google Play'in sistem puan penceresini gösterebilir. Puanın bize değil Apple'a ya da Google'a gider.</p>
 
+<h3>Sunucumuzdaki oyun kaydı</h3>
+<p>Oyuncuların nasıl ilerlediğini, oyunun nerede zor ya da bozuk olduğunu görebilmek için sunucumuz anonim kimliğinin altında oyununun bir kaydını tutar: ilk ve son oynadığın zaman, platform, oyun sürümü, dil, ülke (cihazının bölge ayarından ya da bağlantından; IP adresin saklanmaz), oyun günü, oturum ve oynanan dakika, servet ve gelir, şirketler ve başlangıç rehberindeki adım, Gold bakiyesi ile satın alınan, kazanılan ve harcanan Gold, satın almalar (ürün, fiyat, mağaza ve iadeler; RevenueCat'in bildirdiği şekilde), yerine göre izlenen ödüllü reklamlar ve Ad-Free Pass ya da Home Delivery'nin sende olup olmadığı. Ayrıca önemli anların kısa bir zaman çizelgesini tutar (örneğin oyunu açmak, rehberde bir adım, bir satın alma ya da ödüllü reklam): yalnız en yeni 300 an, her biri 180 gün sonra silinir. İçinde ad, e-posta, cihaz kimliği ya da reklam kimliği yoktur ve onu yalnız biz okuyabiliriz. Oyun istatistikleri ayarına uyar: ayarı kapattığında kayıt ve zaman çizelgesi silinir, başka bir şey gönderilmez. Hukuki dayanak: oyunu çalışır tutmak ve geliştirmekteki meşru menfaatimiz.</p>
+<p>Google Play'de ön kayıt yaptıysan sunucumuz ön kayıt hediyesini RevenueCat ile doğrular ve hediyenin yalnız bir kez verilmesi için Google Play sipariş numarasından üretilmiş, geri çevrilemeyen bir kod saklar. Hesabını sildiğinde bu kod anonim kimliğin olmadan saklanır.</p>
+
 <h2>2. Verini kim işler</h2>
 <table class="ledger">
   <thead><tr><th>Sağlayıcı</th><th>Ne için</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Anonim hesap, Zenginler Listesi, müzayedeler, geri bildirim (Firestore, Cloud Functions), oyun istatistikleri (Analytics), çökme raporları (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Sunucumuzdaki satın alma kayıtları, Home Delivery, saat denetimi ve Zenginler Listesi denetimi (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Oyun kaydı ve zaman çizelgesi, ön kayıt hediyesi doğrulaması (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Reklam göstermek ve ölçmek</td></tr>
     <tr><td>RevenueCat</td><td>Satın almaları ve abonelikleri doğrulamak</td></tr>
     <tr><td>Apple, Google</td><td>Ödemeler, Game Center, Google Play Oyunlar, puan penceresi</td></tr>
@@ -138,6 +143,7 @@
   <li>Cihazındaki oyun verisi: oyunu ya da hesabını silene kadar.</li>
   <li>Hesap, Zenginler Listesi, herkese açık ad, müzayedeler ve geri bildirim: hesabını silene kadar. Ad raporları ve moderasyon kayıtları incelemek için gerektiği sürece tutulur, raporlanan hesap silinince kaldırılır.</li>
   <li>Sunucumuzdaki satın alma, Home Delivery ve Zenginler Listesi denetim kayıtları: hesabını silene kadar.</li>
+  <li>Sunucumuzdaki oyun kaydı: hesabını silene ya da oyun istatistiklerini kapatana kadar; zaman çizelgesindeki anlar 180 gün sonra silinir. Ön kayıt kodu: hediye iki kez verilmesin diye kimliğin olmadan saklanır.</li>
   <li>Oyun istatistikleri: Google Analytics'te sunulan en kısa süre (2 ay). Çökme raporları: Crashlytics'te en çok 90 gün.</li>
   <li>Satın alma kayıtları: Apple, Google ve RevenueCat'te satın alma, iade ve yasa için gerektiği kadar.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Hesabı silmek aboneliği iptal etmez: Home Delivery, mağaza hesabından iptal edene kadar Apple ya da Google tarafından ücretlendirilir.</p>
 
 <p>Hesabını silmek sunucumuzdaki satın alma, Home Delivery ve Zenginler Listesi denetim kayıtlarını da siler. Satın aldıkların Apple ya da Google'da kalır ve aynı mağaza hesabıyla geri yüklenebilir.</p>
+
+<p>Hesabını silmek sunucumuzdaki oyun kaydını ve zaman çizelgesini de siler.</p>
 
 <h2>6. Hakların</h2>
 <p><strong>AB, AEA ve Birleşik Krallık:</strong> verine erişmeyi, düzeltilmesini, silinmesini ya da bir kopyasını isteyebilir, işlemenin kısıtlanmasını isteyebilir ya da itiraz edebilir ve rızanı geri alabilirsin. Veri koruma otoritesine şikâyette de bulunabilirsin. Türkiye'de KVKK kapsamındaki haklar da geçerlidir.</p>

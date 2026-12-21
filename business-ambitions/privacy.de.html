@@ -112,12 +112,17 @@
 <h3>Bewertungen</h3>
 <p>Das Spiel kann das Bewertungsfenster des App Store oder von Google Play zeigen. Deine Bewertung geht an Apple oder Google, nicht an uns.</p>
 
+<h3>Spielakte auf unserem Server</h3>
+<p>Damit wir sehen, wie Spieler vorankommen und wo das Spiel zu schwer oder fehlerhaft ist, führt unser Server unter deiner anonymen ID eine Akte über dein Spiel: wann du zuerst und zuletzt gespielt hast, Plattform, Spielversion, Sprache, Land (aus der Regionseinstellung deines Geräts oder aus deiner Verbindung; deine IP-Adresse wird nicht gespeichert), Spieltag, Sitzungen und gespielte Minuten, Vermögen und Einkommen, Firmen und Schritt in der Einführung, Gold-Stand sowie gekauftes, verdientes und ausgegebenes Gold, Käufe (Produkt, Preis, Store und Erstattungen, wie von RevenueCat gemeldet), angesehene Prämienwerbung je Platzierung und ob du den Ad-Free Pass oder Home Delivery hast. Dazu kommt eine kurze Zeitleiste wichtiger Momente (etwa Spielstart, ein Schritt der Einführung, ein Kauf oder eine Prämienwerbung): nur die neuesten 300, jeder Eintrag wird nach 180 Tagen gelöscht. Sie enthält keinen Namen, keine E-Mail-Adresse, keine Geräte- oder Werbe-ID, und nur wir können sie lesen. Sie folgt der Einstellung für Spielstatistiken: Schaltest du diese aus, werden Akte und Zeitleiste gelöscht und es wird nichts mehr gesendet. Rechtsgrundlage: unser berechtigtes Interesse, das Spiel funktionsfähig zu halten und zu verbessern.</p>
+<p>Wenn du dich bei Google Play vorregistriert hast, prüft unser Server das Vorregistrierungs-Geschenk bei RevenueCat und speichert einen nicht umkehrbaren Code aus der Google-Play-Bestellnummer, damit das Geschenk nur einmal vergeben wird. Löschst du dein Konto, bleibt dieser Code ohne deine anonyme ID erhalten.</p>
+
 <h2>2. Wer deine Daten verarbeitet</h2>
 <table class="ledger">
   <thead><tr><th>Anbieter</th><th>Wofür</th></tr></thead>
   <tbody>
     <tr><td>Google (Firebase)</td><td>Anonymes Konto, Reichenliste, Auktionen, Feedback (Firestore, Cloud Functions), Spielstatistiken (Analytics), Absturzberichte (Crashlytics)</td></tr>
     <tr><td>Google (Firebase)</td><td>Kaufnachweise, Home Delivery, Uhrzeit-Prüfung und Prüfung der Reichenliste auf unserem Server (Cloud Functions, Firestore)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Spielakte und Zeitleiste, Prüfung des Vorregistrierungs-Geschenks (Cloud Functions, Firestore)</td></tr>
     <tr><td>Unity Technologies</td><td>Werbung zeigen und messen</td></tr>
     <tr><td>RevenueCat</td><td>Käufe und Abos bestätigen</td></tr>
     <tr><td>Apple, Google</td><td>Zahlungen, Game Center, Google Play Spiele, Bewertungsfenster</td></tr>
@@ -138,6 +143,7 @@
   <li>Spieldaten auf deinem Gerät: bis du das Spiel oder dein Konto löschst.</li>
   <li>Konto, Reichenliste, öffentlicher Name, Auktionen und Feedback: bis du dein Konto löschst. Namensmeldungen und Moderationsnachweise bleiben, solange sie zur Prüfung nötig sind, und werden gelöscht, wenn das gemeldete Konto gelöscht wird.</li>
   <li>Kaufnachweise, Home-Delivery-Daten und Prüfdaten der Reichenliste auf unserem Server: bis du dein Konto löschst.</li>
+  <li>Spielakte auf unserem Server: bis du dein Konto löschst oder die Spielstatistiken ausschaltest; Einträge der Zeitleiste werden nach 180 Tagen gelöscht. Der Vorregistrierungs-Code: ohne deine ID gespeichert, damit das Geschenk nicht zweimal vergeben wird.</li>
   <li>Spielstatistiken: in Google Analytics für die kürzeste angebotene Dauer (2 Monate). Absturzberichte: bei Crashlytics bis zu 90 Tage.</li>
   <li>Kaufnachweise: bei Apple, Google und RevenueCat, soweit für Käufe, Erstattungen und Gesetze nötig.</li>
 </ul>
@@ -147,6 +153,8 @@
 <p>Das Löschen des Kontos beendet kein Abo: Home Delivery wird von Apple oder Google abgerechnet, bis du es in deinem Store-Konto kündigst.</p>
 
 <p>Das Löschen deines Kontos löscht auch die Kaufnachweise, Home-Delivery-Daten und Prüfdaten der Reichenliste auf unserem Server. Deine Käufe selbst bleiben bei Apple oder Google und lassen sich mit demselben Store-Konto wiederherstellen.</p>
+
+<p>Das Löschen deines Kontos löscht auch deine Spielakte und Zeitleiste auf unserem Server.</p>
 
 <h2>6. Deine Rechte</h2>
 <p><strong>EU, EWR und Vereinigtes Königreich:</strong> Du kannst Auskunft, Berichtigung, Löschung oder eine Kopie deiner Daten verlangen, die Verarbeitung einschränken lassen oder ihr widersprechen und Einwilligungen widerrufen. Du kannst dich auch bei deiner Datenschutzaufsichtsbehörde beschweren.</p>
