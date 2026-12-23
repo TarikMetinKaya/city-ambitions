@@ -51,9 +51,9 @@
   <ul>
     <li>게임을 하기 위해 이름, 이메일, 전화번호를 알려 줄 필요가 없습니다. 게임은 휴대폰에 저장됩니다.</li>
     <li>부자 순위, 경매, 편집부에 보내는 편지가 작동하도록 게임은 익명 계정(무작위 ID)으로 로그인합니다.</li>
-    <li>플레이 통계와 충돌 보고서는 기본으로 켜져 있습니다. <span class="path">프로필 &gt; 정보 &gt; 개인정보</span>에서 언제든 끌 수 있습니다.</li>
+    <li>플레이 통계와 충돌 보고서는 기본으로 켜져 있습니다. <span class="path">프로필 &gt; 설정 &gt; 개인정보</span>에서 언제든 끌 수 있습니다.</li>
     <li>광고는 Unity Ads가 보여 줍니다. 맞춤 광고는 허락한 경우에만 표시됩니다.</li>
-    <li>모두 삭제: <span class="path">프로필 &gt; 정보 &gt; 계정 삭제</span>.</li>
+    <li>모두 삭제: <span class="path">프로필 &gt; 설정 &gt; 계정 삭제</span>.</li>
   </ul>
 </div>
 
@@ -75,13 +75,13 @@
 <p>의견을 보내면 작성한 글(최대 1,000자)과 선택한 이유를 게임 버전, 플랫폼(iOS 또는 Android), 언어, 플레이 일수, 대략적인 재산 구간과 함께 받습니다. 당사만 읽을 수 있습니다. 개인정보는 적지 마세요.</p>
 
 <h3>플레이 통계와 충돌 보고서</h3>
-<p>게임이 어떻게 플레이되는지 파악하고 충돌을 고치기 위해 Firebase Analytics와 Firebase Crashlytics(Google)를 사용합니다. 게임 이벤트(연 화면, 선택, 구매), 앱 버전, 기기 모델, 운영체제, 앱 인스턴스 ID, IP 주소로 추정한 대략적 위치(국가 또는 지역), 성능 측정값, 충돌 기록을 수집합니다. 광고에는 쓰이지 않으며 Firebase는 광고 ID를 읽지 않습니다. 수집은 기본으로 켜져 있고 <span class="path">프로필 &gt; 정보 &gt; 개인정보 &gt; 플레이 통계와 충돌 보고서</span>에서 언제든 끌 수 있습니다. 끄면 더 이상 수집하지 않습니다.</p>
+<p>게임이 어떻게 플레이되는지 파악하고 충돌을 고치기 위해 Firebase Analytics와 Firebase Crashlytics(Google)를 사용합니다. 게임 이벤트(연 화면, 선택, 구매), 앱 버전, 기기 모델, 운영체제, 앱 인스턴스 ID, IP 주소로 추정한 대략적 위치(국가 또는 지역), 성능 측정값, 충돌 기록을 수집합니다. 광고에는 쓰이지 않으며 Firebase는 광고 ID를 읽지 않습니다. 수집은 기본으로 켜져 있고 <span class="path">프로필 &gt; 설정 &gt; 개인정보 &gt; 플레이 통계와 충돌 보고서</span>에서 언제든 끌 수 있습니다. 끄면 더 이상 수집하지 않습니다.</p>
 
 <h3>광고</h3>
 <p>게임은 Unity Ads(Unity Technologies)의 광고를 보여 줍니다. 직접 골라 보는 보상형 광고와, 플레이 이틀째부터 자연스러운 쉬는 지점(탭, 구매, 보상 순간은 제외)에 가끔 나오는 전면 광고입니다. Ad-Free Pass는 전면 광고를 없앱니다. 광고를 보여 주고 측정하기 위해 Unity는 기기 식별자(iOS 공급업체 ID, Android 광고 ID 등. iOS의 IDFA는 허락한 경우에만), 광고 반응, 기기와 네트워크 정보, IP로 추정한 대략적 위치를 수집합니다. Unity는 이 데이터의 독립적인 관리자이며 자세한 내용은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보 처리방침</a>을 참고하세요.</p>
 <ul>
-  <li><strong>iOS:</strong> 시스템이 게임의 추적 허용 여부를 묻습니다(App Tracking Transparency). 허용하면 광고가 맞춤화될 수 있고, 허용하지 않으면 맞춤화되지 않으며 모든 보상은 그대로 받을 수 있습니다. iOS 설정이나 <span class="path">프로필 &gt; 정보 &gt; 개인정보 &gt; 광고 추적</span>에서 바꿀 수 있습니다.</li>
-  <li><strong>Android:</strong> 게임이 맞춤 광고를 원하는지 묻습니다. <span class="path">프로필 &gt; 정보 &gt; 개인정보 &gt; 맞춤 광고</span>에서 언제든 바꿀 수 있습니다. 광고 ID는 Android 설정에서 재설정하거나 삭제할 수 있습니다.</li>
+  <li><strong>iOS:</strong> 시스템이 게임의 추적 허용 여부를 묻습니다(App Tracking Transparency). 허용하면 광고가 맞춤화될 수 있고, 허용하지 않으면 맞춤화되지 않으며 모든 보상은 그대로 받을 수 있습니다. iOS 설정이나 <span class="path">프로필 &gt; 설정 &gt; 개인정보 &gt; 광고 추적</span>에서 바꿀 수 있습니다.</li>
+  <li><strong>Android:</strong> 게임이 맞춤 광고를 원하는지 묻습니다. <span class="path">프로필 &gt; 설정 &gt; 개인정보 &gt; 맞춤 광고</span>에서 언제든 바꿀 수 있습니다. 광고 ID는 Android 설정에서 재설정하거나 삭제할 수 있습니다.</li>
 </ul>
 <p>선택한 내용은 GDPR과 미국 주 개인정보 보호법에 따른 동의 신호로 Unity에 전달됩니다.</p>
 
@@ -149,7 +149,7 @@
 </ul>
 
 <h2>5. 데이터 삭제</h2>
-<p>게임에서 <span class="path">프로필 &gt; 정보 &gt; 계정 삭제</span>를 누르고 막대를 길게 누르세요. 익명 계정, 부자 순위 기록과 이름, 편지, 경매 데이터, 기기의 게임이 바로 삭제됩니다. 플레이 통계는 계정과 연결되어 있지 않으며 기한이 지나면 자동으로 사라집니다. RevenueCat의 구매 기록 삭제를 원하거나 게임이 더 이상 없다면 <a href="mailto:tmkdevcomp@gmail.com">tmkdevcomp@gmail.com</a> 로 연락해 주세요. <a href="delete-account.ko.html">계정 삭제</a>도 참고하세요.</p>
+<p>게임에서 <span class="path">프로필 &gt; 설정 &gt; 계정 삭제</span>를 누르고 막대를 길게 누르세요. 익명 계정, 부자 순위 기록과 이름, 편지, 경매 데이터, 기기의 게임이 바로 삭제됩니다. 플레이 통계는 계정과 연결되어 있지 않으며 기한이 지나면 자동으로 사라집니다. RevenueCat의 구매 기록 삭제를 원하거나 게임이 더 이상 없다면 <a href="mailto:tmkdevcomp@gmail.com">tmkdevcomp@gmail.com</a> 로 연락해 주세요. <a href="delete-account.ko.html">계정 삭제</a>도 참고하세요.</p>
 <p>계정을 삭제해도 구독은 해지되지 않습니다. Home Delivery는 스토어 계정에서 해지할 때까지 Apple 또는 Google이 요금을 청구합니다.</p>
 
 <p>계정을 삭제하면 당사 서버의 구매 기록, Home Delivery 기록, 부자 순위 확인 기록도 삭제됩니다. 구매 자체는 Apple 또는 Google에 남으며 같은 스토어 계정으로 복원할 수 있습니다.</p>
